@@ -123,7 +123,7 @@ export function removeReasoning(response: string): string {
 export const models = [
     { cute_name: `luna$0`, api_name: "gpt-6-luna", provider: Provider.ofOpenai(), reasoning: { effort: "low"}},
     { cute_name: `sol$2`, api_name: "gpt-6.1-sol", provider: Provider.ofOpenai(), reasoning: { effort: "high", summary: "auto" }},
-    { cute_name: `astra$10`, api_name: "gpt-6-astra", provider: Provider.ofOpenai(), reasoning: { effort: "high", summary: "auto" }},
+    { cute_name: `astra$10`, api_name: "gpt-6.3-astra", provider: Provider.ofOpenai(), reasoning: { effort: "high", summary: "auto" }},
 
     { cute_name: `opus$4`, api_name: "claude-opus-5-5", provider: Provider.ofClaude("https://api.anthropic.com/v1/messages", "CLAUDE_KEY"),
         reasoning: { type: "adaptive", display: "summarized" }},
